@@ -1,0 +1,8 @@
+{
+  "name": "Remix: منصة سلمان الذكية",
+  "description": "المنصة الذكية المتكاملة للمهندس خالد سلمان لإدارة نماذج الذكاء الاصطناعي والخدمات التقنية وعرض إنجازاته المميزة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

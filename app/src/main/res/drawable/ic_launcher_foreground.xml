@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered 66dp icon. 108dp total, so starts at 21,21 to 87,87 -->
+    <!-- AI Brain Gear Core Emblem -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,30 A12,12 0 1,1 54,54 A12,12 0 1,1 54,30 Z M54,24 A18,18 0 0,0 36,42 A18,18 0 0,0 54,60 A18,18 0 0,0 72,42 A18,18 0 0,0 54,24 Z" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M54,16 L54,24 M54,60 L54,68 M30,42 L38,42 M70,42 L78,42 M37,25 L43,31 M71,59 L77,65 M37,59 L43,53 M71,25 L77,31" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 A4,4 0 1,0 54,46 A4,4 0 1,0 54,38 Z" />
+    <!-- Neural Network connections -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,16 C35,16 24,35 30,42 M54,68 C73,68 84,49 78,42" />
+</vector>
